@@ -1,0 +1,1 @@
+Read our documentation on [how to build and configure Cirrus Open](http://wiki.cirrusopen.org/index.php/Main_Page) that we are currently working on. A script will be available in the near future that will automate the process and ready for use.
